@@ -10,4 +10,4 @@
 ### Corregido
 - Ajustes menores en la interfaz de usuario.
 
-Para más detalles sobre cambios anteriores, consulta los [registros de versiones anteriores](https://github.com/tu-usuario/YugiCollectionApp/releases).
+Para más detalles sobre cambios anteriores, consulta los [registros de versiones anteriores](https://github.com/rimissgames/yugioh-collection-manager/releases).
